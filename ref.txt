@@ -1,4 +1,8 @@
-cd ~/code/project_mdbook/mdbook-header-footer
+cd ~/code/project_mdbook
+
+cargo new mdbook-header-footer
+cd mdbook-header-footer
+
 cargo clean
 rm Cargo.lock
 cargo build --release
