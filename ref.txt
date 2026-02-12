@@ -1,0 +1,14 @@
+cd ~/code/project_mdbook/mdbook-header-footer
+cargo clean
+rm Cargo.lock
+cargo build --release
+
+
+cd ~/code/project_mdbook/engineering-docs 
+mdbook serve
+
+
+cargo uninstall mdbook
+cargo install mdbook --version 0.4.52
+
+mdbook --version

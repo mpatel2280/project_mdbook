@@ -1,0 +1,14 @@
+/home/manish/code/project_mdbook/mdbook-header-footer/target/release/deps/thiserror-fc19464f7541ba47.d: /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/manish/code/project_mdbook/mdbook-header-footer/target/release/build/thiserror-05ef7091ef77a085/out/private.rs
+
+/home/manish/code/project_mdbook/mdbook-header-footer/target/release/deps/libthiserror-fc19464f7541ba47.rlib: /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/manish/code/project_mdbook/mdbook-header-footer/target/release/build/thiserror-05ef7091ef77a085/out/private.rs
+
+/home/manish/code/project_mdbook/mdbook-header-footer/target/release/deps/libthiserror-fc19464f7541ba47.rmeta: /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs /home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs /home/manish/code/project_mdbook/mdbook-header-footer/target/release/build/thiserror-05ef7091ef77a085/out/private.rs
+
+/home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/lib.rs:
+/home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/aserror.rs:
+/home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/display.rs:
+/home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/var.rs:
+/home/manish/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/thiserror-2.0.18/src/private.rs:
+/home/manish/code/project_mdbook/mdbook-header-footer/target/release/build/thiserror-05ef7091ef77a085/out/private.rs:
+
+# env-dep:OUT_DIR=/home/manish/code/project_mdbook/mdbook-header-footer/target/release/build/thiserror-05ef7091ef77a085/out

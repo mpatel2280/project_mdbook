@@ -1,0 +1,13 @@
+.custom-header {
+    background-color: #1e293b;
+    color: white;
+    padding: 12px;
+    margin-bottom: 20px;
+}
+
+.custom-footer {
+    text-align: center;
+    font-size: 14px;
+    margin-top: 40px;
+    color: #64748b;
+}

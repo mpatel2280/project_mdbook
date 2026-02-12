@@ -1,0 +1,10 @@
+[book]
+title = "Engineering Docs"
+authors = ["Manish Patel"]
+language = "en"
+
+[preprocessor.header-footer]
+command = "../mdbook-header-footer/target/release/mdbook-header-footer"
+
+[output.html]
+additional-css = ["theme/custom.css"]
